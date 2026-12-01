@@ -35,7 +35,7 @@
 		"changeset": "changeset"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "2.5.15",
+		"@biomejs/biome": "2.6.9",
 		"@changesets/cli": "3.0.3",
 		"@types/node": "26.6.6",
 		"aws-cdk-lib": "2.275.0",
