@@ -22,7 +22,7 @@ import { App } from "aws-cdk-lib";
 import { PowertoolsFunctionDefaults } from "cdk-aws-lambda-powertools-blueprint";
 
 const app = new App({
-  propertyInjectors: [new PowertoolsFunctionDefaults()],
+	propertyInjectors: [new PowertoolsFunctionDefaults()],
 });
 ```
 
@@ -36,7 +36,7 @@ import { PowertoolsFunctionDefaults } from "cdk-aws-lambda-powertools-blueprint"
 const app = new App();
 
 const stack = new MyStack(app, "MyStack", {
-  propertyInjectors: [new PowertoolsFunctionDefaults()],
+	propertyInjectors: [new PowertoolsFunctionDefaults()],
 });
 ```
 
@@ -52,14 +52,14 @@ import { NodejsFunction } from "aws-cdk-lib/aws-lambda-nodejs";
 import { PowertoolsFunctionDefaults } from "cdk-aws-lambda-powertools-blueprint";
 
 const app = new App({
-  propertyInjectors: [new PowertoolsFunctionDefaults()],
+	propertyInjectors: [new PowertoolsFunctionDefaults()],
 });
 
 const stack = new Stack(app, "MyStack");
 
 const fn = new NodejsFunction(stack, "MyFunction", {
-  functionName: "service-my-function",
-  runtime: Runtime.NODEJS_22_X,
+	functionName: "service-my-function",
+	runtime: Runtime.NODEJS_22_X,
 });
 ```
 
@@ -71,11 +71,11 @@ import { App } from "aws-cdk-lib";
 import { PowertoolsFunctionDefaults } from "cdk-aws-lambda-powertools-blueprint";
 
 const app = new App({
-  propertyInjectors: [
-    new PowertoolsFunctionDefaults({
-      powertoolsVersion: "2.30.0",
-    }),
-  ],
+	propertyInjectors: [
+		new PowertoolsFunctionDefaults({
+			powertoolsVersion: "2.30.0",
+		}),
+	],
 });
 ```
 
@@ -90,14 +90,14 @@ import { Function, Runtime } from "aws-cdk-lib/aws-lambda";
 import { PowertoolsFunctionDefaults } from "cdk-aws-lambda-powertools-blueprint";
 
 const app = new App({
-  propertyInjectors: [new PowertoolsFunctionDefaults()],
+	propertyInjectors: [new PowertoolsFunctionDefaults()],
 });
 
 const stack = new Stack(app, "MyStack");
 
 const fn = new Function(stack, "MyFunction", {
-  functionName: "service-my-function",
-  runtime: Runtime.PYTHON_3_13,
+	functionName: "service-my-function",
+	runtime: Runtime.PYTHON_3_13,
 });
 ```
 
@@ -112,14 +112,14 @@ import { Function, Runtime } from "aws-cdk-lib/aws-lambda";
 import { PowertoolsFunctionDefaults } from "cdk-aws-lambda-powertools-blueprint";
 
 const app = new App({
-  propertyInjectors: [new PowertoolsFunctionDefaults()],
+	propertyInjectors: [new PowertoolsFunctionDefaults()],
 });
 
 const stack = new Stack(app, "MyStack");
 
 const fn = new Function(stack, "MyFunction", {
-  functionName: "service-my-function",
-  runtime: Runtime.JAVA_21,
+	functionName: "service-my-function",
+	runtime: Runtime.JAVA_21,
 });
 ```
 
