@@ -38,7 +38,7 @@
 		"@biomejs/biome": "2.6.12",
 		"@changesets/cli": "3.2.0",
 		"@types/node": "26.6.12",
-		"aws-cdk-lib": "2.279.0",
+		"aws-cdk-lib": "2.280.0",
 		"constructs": "10.8.1",
 		"jsii": "6.0.25",
 		"jsii-pacmak": "1.143.0",
