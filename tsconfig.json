@@ -24,7 +24,7 @@
 		"stripInternal": false,
 		"target": "es2022",
 		"composite": false,
-		"tsBuildInfoFile": "dist\\tsconfig.tsbuildinfo",
+		"tsBuildInfoFile": "dist\\tsconfig.tsbuildinfo"
 	},
 	"include": ["lib/**/*.ts", "test/**/*.ts"],
 	"exclude": ["node_modules", "dist/**/*.ts"]
