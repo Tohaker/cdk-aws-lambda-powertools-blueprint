@@ -5,7 +5,6 @@
 		"inlineSourceMap": true,
 		"inlineSources": true,
 		"types": ["node", "vitest/globals"],
-		"alwaysStrict": true,
 		"declaration": true,
 		"incremental": true,
 		"lib": ["es2022"],
@@ -26,7 +25,6 @@
 		"target": "es2022",
 		"composite": false,
 		"tsBuildInfoFile": "dist\\tsconfig.tsbuildinfo",
-		"esModuleInterop": true
 	},
 	"include": ["lib/**/*.ts", "test/**/*.ts"],
 	"exclude": ["node_modules", "dist/**/*.ts"]
